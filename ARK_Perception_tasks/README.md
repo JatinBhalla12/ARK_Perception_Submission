@@ -8,4 +8,4 @@ ARK_Perception_tasks/
 ├── ark_yolo/               # Task 2.2: YOLO11n INT8 Smart Meter Reader + Hybrid Pipeline
 ├── task2_Optical_Flow/     # Task 2.3: From-scratch Lucas-Kanade Optical Flow & Feature Matching
 ├── reports/                # Final Overleaf PDF reports (Task 2.1, 2.2, 2.3)
-└── .gitignore
+
