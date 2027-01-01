@@ -5,7 +5,7 @@ Sparse **Lucas–Kanade optical flow** implemented from scratch (without `cv2.ca
 ## Folder Structure
 ```text
 task2_Optical_Flow/
-├── inputs/                          # Source video / frames (if large, keep git-ignored)
+├── inputs/                          # Source video / frames 
 ├── outputs/
 │   ├── lk_demo.mp4                  # Tracked features & optical flow vectors overlay
 │   ├── trajectories_collision.png   # Subject trajectories + predicted collision point
