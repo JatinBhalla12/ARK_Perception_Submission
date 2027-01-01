@@ -8,7 +8,6 @@ ark_yolo/
 ├── dataset/
 │   └── data.yaml                 # 15-class config (images/labels git-ignored)
 ├── src/
-│   ├── step1_inspect_and_crop.py # Initial inference & left-to-right sorting
 │   ├── train.py                  # Fine-tune yolo11n (50 epochs, RTX 5050)
 │   ├── export_int8.py            # Static INT8 TFLite export (run on Linux/Colab)
 │   └── hybrid_pipeline.py        # 3-state LOCKING / TRACKING / RECOVERY pipeline
